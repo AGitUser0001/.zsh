@@ -11,7 +11,7 @@ SETUP='builtin emulate -L zsh; builtin setopt $SETUP_OPTIONS;'
 builtin eval "${SETUP#*;}";
 export PATH FPATH CDPATH MODULE_PATH
 if [[ $OSTYPE == linux* ]]; then
-  path=( $HOMEBREW_PREFIX/bin $HOMEBREW_PREFIX/sbin $path )
+  path=( ~/.local/bin $HOMEBREW_PREFIX/bin $HOMEBREW_PREFIX/sbin $path )
   [[ -d $HOMEBREW_PREFIX/opt/python/libexec/bin ]] && path=( $HOMEBREW_PREFIX/opt/python/libexec/bin $path )
 fi
 if [[ $OSTYPE == darwin* ]]; then
