@@ -78,6 +78,7 @@ PS2=$'%K{208}%F{black} $(
 PS3=$'%K{green}%F{black} ? %k%f%b%s '
 PS4='%K{red}%F{white} %e %N:%i %D{.%6.} %k%f%b%s '
 SPROMPT="%K{8} '%R' to '%r'  [n]o  yes  abort  edit %k%f%b%s "
+TIMEFMT=$'\e[48;5;8m %J  \e[38;5;244m%U user %S system %P cpu  \e[38;5;214m%*E total \e[0m'
 
 __reset
 zle-push
